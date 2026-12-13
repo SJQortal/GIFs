@@ -1,0 +1,9 @@
+{
+  "name": "GIFs",
+  "short_name": "GIFs",
+  "description": "A community GIF library for Qortal chat. Add GIFs or a batch of files, tag them with words, and find them later.",
+  "version": "1.0.0",
+  "main": "index.html",
+  "category": "SOCIAL",
+  "tags": ["gifs", "chat", "stickers", "qdn"]
+}

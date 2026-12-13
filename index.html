@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#12141a" />
+    <title>GIFs</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      (function () {
+        try {
+          var path = location.pathname || '';
+          if (/\/render\/(APP|WEBSITE)\//i.test(path) && !/\/$/.test(path)) {
+            var base = document.createElement('base');
+            base.href = path + '/' + location.search + location.hash;
+            document.head.insertBefore(base, document.head.firstChild);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script src="./compress.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
